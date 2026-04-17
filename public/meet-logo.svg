@@ -1,0 +1,24 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="8" y="8" width="112" height="112" rx="30" fill="#0B0D12"/>
+  <rect x="8.75" y="8.75" width="110.5" height="110.5" rx="29.25" stroke="url(#stroke)" stroke-opacity="0.55" stroke-width="1.5"/>
+  <rect x="18" y="18" width="92" height="92" rx="22" fill="url(#panel)"/>
+  <path
+    d="M30 82V47C30 43.6863 32.6863 41 36 41C38.4187 41 40.6108 42.4549 41.5607 44.679L52.8119 71.0045C54.3547 74.6142 59.5016 74.6951 61.1568 71.1358L73.4409 44.7244C74.4252 42.6083 76.5454 41.2539 78.8555 41.2539C82.2499 41.2539 85 44.0041 85 47.3985V82"
+    stroke="#F4EEE6"
+    stroke-width="8.5"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path d="M95 48V72" stroke="#8BA0FF" stroke-width="8.5" stroke-linecap="round"/>
+  <circle cx="95" cy="84" r="5.5" fill="#8BA0FF"/>
+  <defs>
+    <linearGradient id="stroke" x1="20" y1="16" x2="111" y2="116" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8BA0FF"/>
+      <stop offset="1" stop-color="#8BA0FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="26" y1="24" x2="102" y2="106" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121723"/>
+      <stop offset="1" stop-color="#0C0F15"/>
+    </linearGradient>
+  </defs>
+</svg>
